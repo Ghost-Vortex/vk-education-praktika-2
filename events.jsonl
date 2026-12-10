@@ -1,0 +1,10 @@
+{"event_id":"e01","event_time":"2026-12-01T22:01:00Z","kind":"view"}
+{"event_id":"e02","event_time":"2026-12-01T22:12:00Z","kind":"view"}
+{"event_id":"e03","event_time":"2026-12-01T22:03:00Z","kind":"view"}
+{"event_id":"e01","event_time":"2026-12-01T22:01:00Z","kind":"view"}
+{"event_id":"e04","event_time":"2026-12-01T22:08:00Z","kind":"cart"}
+{"event_id":"e05","event_time":"2026-12-02T02:17:00+03:00","kind":"view"}
+{"event_id":"e06","event_time":"2026-12-01T22:04:00Z","kind":"cart"}
+{"event_id":"e06","event_time":"2026-12-01T22:04:00Z","kind":"cart"}
+{"event_id":"e05","event_time":"2026-12-01T23:17:00Z","kind":"cart"}
+{"event_id":"e07","event_time":"not-a-time","kind":"view"}

@@ -1,0 +1,10 @@
+services:
+  p2-demo:
+    image: python:3.12-slim
+    working_dir: /demo
+    command: ["python", "-u", "demo.py"]
+    network_mode: none
+    read_only: true
+    volumes:
+      - ./demo.py:/demo/demo.py:ro
+      - ./events.jsonl:/demo/events.jsonl:ro
