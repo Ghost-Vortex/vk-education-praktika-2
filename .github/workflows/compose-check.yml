@@ -1,0 +1,28 @@
+name: Compose smoke test
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/compose-check.yml
+      - docker-compose.yml
+      - demo.py
+      - events.jsonl
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate Compose
+        run: docker compose config -q
+      - name: Run event-processing checks
+        run: docker compose up --abort-on-container-exit --exit-code-from p2-demo
+      - name: Container status
+        if: always()
+        run: docker compose ps -a
+      - name: Clean up
+        if: always()
+        run: docker compose down
